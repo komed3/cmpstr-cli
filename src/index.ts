@@ -18,7 +18,7 @@
  * 
  * @author Paul Köhler (komed3)
  * @license MIT
- * @version 1.2.2
+ * @version 1.2.3
  */
 
 'use strict';
@@ -49,7 +49,7 @@ program
   .description( 'CLI for the lightweight CmpStr package.\nIt enables direct use of CmpStr’s ' +
                 'core features such as string normalization,\nsimilarity scoring, and matrix ' +
                 'comparison via the terminal.\n\nAll inputs can also refer to readable files.' )
-  .version( 'CmpStr CLI 1.2.2\nCmpstr 3.4.0', '-v, --version', 'Output the version number' );
+  .version( 'CmpStr CLI 1.2.3\nCmpstr 3.4.1', '-v, --version', 'Output the version number' );
 
 // Global options available for all commands
 program
